@@ -1,0 +1,196 @@
+/* /* /* App.css - Dark Mode Theme for Expense Tracker
+
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff;
+}
+
+a {
+  color: #bb86fc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 2rem;
+}
+
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select,
+button {
+  background-color: #333;
+  border: 1px solid #555;
+  border-radius: 4px;
+  padding: 10px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus,
+select:focus {
+  outline: none;
+  border-color: #bb86fc;
+  box-shadow: 0 0 5px #bb86fc;
+}
+
+button {
+  background-color: #6200ee;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #3700b3;
+}
+
+
+.expense-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e1e1e;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  transition: background-color 0.2s ease;
+}
+
+.expense-item:hover {
+  background-color: #333;
+}
+
+.expense-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.expense-amount {
+  font-weight: bold;
+  color: #03dac6;
+}
+
+.total {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #ffffff;
+}
+
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 10px;
+  }
+} */
+
+  /* App-level styles (NOT page-specific) */
+ 
+/* nav {
+  background-color: #1976d2;
+  padding: 10px 20px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+ 
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+ 
+nav a:hover {
+  text-decoration: underline;
+}
+ 
+nav button {
+  margin-left: auto;
+  background-color: #d32f2f;
+  border: none;
+  padding: 6px 12px;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+ 
+nav button:hover {
+  background-color: #9a0007;
+} * */
+
+nav {
+  background-color: #1e1e1e;
+  padding: 12px 20px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  border-bottom: 1px solid #2c2c2c;
+}
+ 
+nav a {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-size: 14px;
+}
+ 
+nav a:hover {
+  color: #4f8cff;
+}
+ 
+nav button {
+  margin-left: auto;
+  background-color: #ff5c5c;
+  border: none;
+  color: #121212;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+ 
+nav button:hover {
+  opacity: 0.9;
+}
+ 
